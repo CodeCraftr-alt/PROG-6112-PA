@@ -1,100 +1,71 @@
-# PROG_PA Project
+# Cybersecurity Awareness Chatbot
 
-This project contains two Java applications: LibraryApp and TVSeriesManagement, along with their respective unit tests.
+This is my Part 1 console chatbot for the PROG6221 POE. The chatbot gives basic cybersecurity awareness tips and responds to simple questions from the user.
 
-## Project Structure
+## What the program does
 
-- `Library App/`
-  - `LibraryApp.java`: Main class for the library book report application.
-- `TV Series/`
-  - `TVSeriesManagement.java`: Main class for the TV series management application.
-- `tests/`
-  - `LibraryApptest.java`: Unit tests for LibraryApp.
-  - `TVSeriesManagementtest.java`: (Currently empty) Placeholder for additional tests for TVSeriesManagement.
+- Plays a short WAV voice greeting when the program starts.
+- Displays an ASCII art cybersecurity logo.
+- Asks the user for their name and uses it in the conversation.
+- Answers basic questions about passwords, phishing, safe browsing, scams, malware, and two-factor authentication.
+- Handles empty or unclear input with a friendly default message.
+- Uses console colours and a small typing effect to make the chat easier to read.
 
-## Prerequisites
+## How to run it
 
-- Java Development Kit (JDK) installed (version 8 or higher).
-- Ensure `javac` and `java` are in your PATH.
+1. Open the `Chatbot` folder in Visual Studio.
+2. Make sure the `assets` folder contains:
+   - `greeting.wav`
+   - `ascii-art.txt`
+3. Run the project.
 
-## Compilation
+You can also run it from the terminal:
 
-Compile the main classes:
-
-```bash
-javac "Library App/LibraryApp.java"
-javac "TV Series/TVSeriesManagement.java"
+```powershell
+cd Chatbot
+dotnet run
 ```
 
-Compile the test classes:
+## Questions to try
 
-```bash
-javac -cp "Library App" tests/LibraryApptest.java
-```
-
-## Running the Applications
-
-### LibraryApp
-
-Run the library book report:
-
-```bash
-java -cp "Library App" LibraryApp
-```
-
-This will display a report of sample books.
-
-### TVSeriesManagement
-
-Run the TV series management menu:
-
-```bash
-java -cp "TV Series" TVSeriesManagement
-```
-
-Follow the on-screen prompts to capture, search, update, delete series, or print reports.
-
-**Note:** If running from VSCode, ensure the classpath includes the "TV Series" directory. The correct classpath is `-cp "TV Series"`, not the default bin directory if the classes are compiled in subdirectories.
-
-## Running Tests
-
-### TVSeriesManagement Tests
-
-The TVSeriesManagement class includes built-in unit tests. Run them with:
-
-```bash
-java -cp "TV Series" TVSeriesManagement test
-```
-
-### LibraryApp Tests
-
-Run the unit tests for LibraryApp:
-
-```bash
-java -ea -cp "Library App:tests" LibraryApptest
-```
-
-Note: The `-ea` flag enables Java assertions, which are used in the test methods.
-
-## Test Coverage
-
-- **TVSeriesManagement**: Tests cover capturing, searching, updating, deleting series, and age restriction validation.
-- **LibraryApp**: Tests cover Book, Fiction, and NonFiction classes, including constructors, getters, and getDetails() methods.
-
-All tests should pass if the implementations are correct.
-
-## Notes
-
-- The project uses default packages (no package declarations).
-- Directory names contain spaces, so use quotes in commands.
-- For TVSeriesManagement, the application uses console input; run in an interactive terminal.
-- If using an IDE, ensure the classpath includes the respective directories.
+```text
+How are you?
+What is your purpose?
+What can I ask you about?
+Tell me about passwords
+What is phishing?
+How can I browse safely?
+What is two-factor authentication?
 
 
-## References 
+## References
 
-- Lowe, D. (2005) Java All-in-One Desk Reference for Dummies. Hoboken, NJ: Wiley Publishing, Inc. ISBN 9780764589614. Available at: Wiley (Accessed: 25 August 2025).
-- Farrell, J. (2016) Java Programming. 8th ed. Boston, MA: Cengage Learning. ISBN 9781285856919. Available at: Cengage (Accessed: 28 August 2025).
-- Farrell, J. (2019) Java Programming. 9th ed. Boston, MA: Cengage Learning. ISBN 9781337397070. Available at: Cengage (Accessed:  30 August 2025).
-- OpenAI (2025) ChatGPT [Java]. Available at: https://chat.openai.com/ (Accessed: 5 September 2025).
+Microsoft. (n.d.) Tutorial: Create a .NET console application. Microsoft Learn. Available at: https://learn.microsoft.com/en-us/dotnet/core/tutorials/create-console-app
+ (Accessed: 20 March 2026).
 
+Microsoft. (n.d.) Create methods in C# console applications (Get started with C#, Part 5). Microsoft Learn. Available at: https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-5/
+ (Accessed: 19 March 2026).
+
+Microsoft. (n.d.) SoundPlayer Class (System.Media). Microsoft Learn. Available at: https://learn.microsoft.com/en-us/dotnet/api/system.media.soundplayer?view=windowsdesktop-9.0
+ (Accessed: 18 March 2026).
+
+Microsoft. (n.d.) SoundPlayer Class - Windows Forms. Microsoft Learn. Available at: https://learn.microsoft.com/en-us/dotnet/desktop/winforms/controls/soundplayer-class
+ (Accessed: 17 March 2026).
+
+Microsoft. (n.d.) Learn C# - free tutorials, courses, videos, and more. .NET. Available at: https://dotnet.microsoft.com/en-us/learn/csharp
+ (Accessed: 16 March 2026).
+
+National Institute of Standards and Technology (NIST). (n.d.) Phishing. Available at: https://www.nist.gov/itl/smallbusinesscyber/guidance-topic/phishing
+ (Accessed: 15 March 2026).
+
+National Institute of Standards and Technology (NIST). (2023) NIST Phish Scale User Guide. Available at: https://www.nist.gov/publications/nist-phish-scale-user-guide
+ (Accessed: 14 March 2026).
+
+Cybersecurity and Infrastructure Security Agency (CISA). (2021) Avoiding social engineering and phishing attacks. Available at: https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks
+ (Accessed: 13 March 2026).
+
+Cybersecurity and Infrastructure Security Agency (CISA). (n.d.) Recognize and report phishing. Available at: https://www.cisa.gov/secure-our-world/recognize-and-report-phishing
+ (Accessed: 11 March 2026).
+
+Cybersecurity and Infrastructure Security Agency (CISA). (n.d.) Malware, phishing, and ransomware. Available at: https://www.cisa.gov/topics/cyber-threats-and-advisories/malware-phishing-and-ransomware
+ (Accessed: 09 March 2026).
